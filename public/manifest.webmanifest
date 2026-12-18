@@ -1,0 +1,10 @@
+{
+  "name": "GeoTag Attendance",
+  "short_name": "GeoTag",
+  "description": "Simple, secure, location-verified attendance.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f2",
+  "theme_color": "#12372e",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

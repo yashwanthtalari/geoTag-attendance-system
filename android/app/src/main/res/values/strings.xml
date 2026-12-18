@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GeoTag Attendance</string>
+    <string name="title_activity_main">GeoTag Attendance</string>
+    <string name="package_name">com.geotag.attendance</string>
+    <string name="custom_url_scheme">com.geotag.attendance</string>
+</resources>

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+*.local
+*.log
+playwright-report/
+test-results/
+.android-skills-source/
+.playwright-cli/
+tmp/
+output/
+*.tsbuildinfo
+.DS_Store
